@@ -1,0 +1,15 @@
+/Users/bojankovacevski/ProductInventory_API/Infrastructure/bin/Debug/net9.0/Infrastructure.deps.json
+/Users/bojankovacevski/ProductInventory_API/Infrastructure/bin/Debug/net9.0/Infrastructure.dll
+/Users/bojankovacevski/ProductInventory_API/Infrastructure/bin/Debug/net9.0/Infrastructure.pdb
+/Users/bojankovacevski/ProductInventory_API/Infrastructure/bin/Debug/net9.0/Domain.dll
+/Users/bojankovacevski/ProductInventory_API/Infrastructure/bin/Debug/net9.0/Domain.pdb
+/Users/bojankovacevski/ProductInventory_API/Infrastructure/obj/Debug/net9.0/Infrastructure.csproj.AssemblyReference.cache
+/Users/bojankovacevski/ProductInventory_API/Infrastructure/obj/Debug/net9.0/Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/Users/bojankovacevski/ProductInventory_API/Infrastructure/obj/Debug/net9.0/Infrastructure.AssemblyInfoInputs.cache
+/Users/bojankovacevski/ProductInventory_API/Infrastructure/obj/Debug/net9.0/Infrastructure.AssemblyInfo.cs
+/Users/bojankovacevski/ProductInventory_API/Infrastructure/obj/Debug/net9.0/Infrastructure.csproj.CoreCompileInputs.cache
+/Users/bojankovacevski/ProductInventory_API/Infrastructure/obj/Debug/net9.0/Infrastr.15EFFBFE.Up2Date
+/Users/bojankovacevski/ProductInventory_API/Infrastructure/obj/Debug/net9.0/Infrastructure.dll
+/Users/bojankovacevski/ProductInventory_API/Infrastructure/obj/Debug/net9.0/refint/Infrastructure.dll
+/Users/bojankovacevski/ProductInventory_API/Infrastructure/obj/Debug/net9.0/Infrastructure.pdb
+/Users/bojankovacevski/ProductInventory_API/Infrastructure/obj/Debug/net9.0/ref/Infrastructure.dll

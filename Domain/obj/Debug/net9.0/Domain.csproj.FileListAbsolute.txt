@@ -1,0 +1,11 @@
+/Users/bojankovacevski/ProductInventory_API/Domain/bin/Debug/net9.0/Domain.deps.json
+/Users/bojankovacevski/ProductInventory_API/Domain/bin/Debug/net9.0/Domain.dll
+/Users/bojankovacevski/ProductInventory_API/Domain/bin/Debug/net9.0/Domain.pdb
+/Users/bojankovacevski/ProductInventory_API/Domain/obj/Debug/net9.0/Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/bojankovacevski/ProductInventory_API/Domain/obj/Debug/net9.0/Domain.AssemblyInfoInputs.cache
+/Users/bojankovacevski/ProductInventory_API/Domain/obj/Debug/net9.0/Domain.AssemblyInfo.cs
+/Users/bojankovacevski/ProductInventory_API/Domain/obj/Debug/net9.0/Domain.csproj.CoreCompileInputs.cache
+/Users/bojankovacevski/ProductInventory_API/Domain/obj/Debug/net9.0/Domain.dll
+/Users/bojankovacevski/ProductInventory_API/Domain/obj/Debug/net9.0/refint/Domain.dll
+/Users/bojankovacevski/ProductInventory_API/Domain/obj/Debug/net9.0/Domain.pdb
+/Users/bojankovacevski/ProductInventory_API/Domain/obj/Debug/net9.0/ref/Domain.dll
