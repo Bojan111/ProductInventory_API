@@ -13,3 +13,4 @@
 /Users/bojankovacevski/ProductInventory_API/Infrastructure/obj/Debug/net9.0/refint/Infrastructure.dll
 /Users/bojankovacevski/ProductInventory_API/Infrastructure/obj/Debug/net9.0/Infrastructure.pdb
 /Users/bojankovacevski/ProductInventory_API/Infrastructure/obj/Debug/net9.0/ref/Infrastructure.dll
+/Users/bojankovacevski/ProductInventory_API/Infrastructure/obj/Debug/net9.0/Infrastructure.sourcelink.json

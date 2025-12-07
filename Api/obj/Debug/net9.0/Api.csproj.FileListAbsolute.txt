@@ -160,3 +160,4 @@
 /Users/bojankovacevski/ProductInventory_API/Api/obj/Debug/net9.0/Api.pdb
 /Users/bojankovacevski/ProductInventory_API/Api/obj/Debug/net9.0/Api.genruntimeconfig.cache
 /Users/bojankovacevski/ProductInventory_API/Api/obj/Debug/net9.0/ref/Api.dll
+/Users/bojankovacevski/ProductInventory_API/Api/obj/Debug/net9.0/Api.sourcelink.json
